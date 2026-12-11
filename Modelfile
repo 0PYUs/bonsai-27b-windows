@@ -1,0 +1,10 @@
+FROM ./donnees/Bonsai-27B-Q1_0.gguf
+FROM ./donnees/Bonsai-27B-mmproj-Q8_0.gguf
+RENDERER qwen3.5
+PARSER qwen3.5
+PARAMETER num_ctx 8192
+PARAMETER temperature 0.7
+PARAMETER top_p 0.95
+PARAMETER top_k 20
+PARAMETER repeat_penalty 1.0
+PARAMETER min_p 0.0
